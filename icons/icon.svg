@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#fff"/>
+  <g transform="translate(76 168) scale(1.43)">
+    <g transform="translate(14 0) skewX(-14)" fill="none" stroke="#e8232f" stroke-width="17" stroke-linejoin="miter" stroke-miterlimit="10">
+      <path d="M14 12H70V86H8V62"/>
+      <path d="M96 12H140L158 30V68L140 86H96Z"/>
+      <path d="M184 92V12H226V49H189L232 88"/>
+    </g>
+    <text x="126" y="122" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-style="italic" font-weight="700" font-size="14.5" letter-spacing="6.5" fill="#1b2f86">JACK DEX RACING</text>
+  </g>
+</svg>

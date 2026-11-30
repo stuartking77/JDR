@@ -1,6 +1,8 @@
-# Kartify
+# JDR Setup
 
-A kart setup sheet for iPhone, built from the original Excel workbook.
+The Jack Dex Racing kart setup sheet for iPhone, started from Kartify and styled in the JDR livery
+(navy and royal blue with JDR red and white). The logo is `icons/jdr-logo.svg`; the app icons are
+rendered from `icons/icon.svg`.
 It's a web app (PWA) hosted on GitHub Pages. Add it to your home screen and it runs
 full screen and works offline at the track.
 
@@ -43,7 +45,7 @@ full screen and works offline at the track.
 ## Publishing to GitHub Pages
 
 The app is served from the `main` branch (**Settings → Pages → Deploy from a branch → main / (root)**)
-at https://stuartking77.github.io/Kartify/. Every push to `main` republishes it.
+at https://stuartking77.github.io/JDR/. Every push to `main` republishes it.
 
 ## Installing on iPhone
 
@@ -58,3 +60,5 @@ python3 -m http.server 8000
 ```
 
 When you change app files, bump `VERSION` in `sw.js` so installed copies update.
+
+Data is stored under its own key (`jdr.v1`), separate from Kartify. Move events across with a Kartify backup: export there, import here.

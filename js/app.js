@@ -10,7 +10,7 @@ const $hdr = document.getElementById('hdr');
 const $nav = document.getElementById('nav');
 const ui = { session: null, view: 'session', tyre: null }; // view: session | pressure | grid
 
-const LOGO = `<svg class="logo" viewBox="0 0 86 86" aria-label="Shift Motorsport"><defs><mask id="sm_logo"><rect width="86" height="86" fill="#fff"/><path d="M25 0h5v30H0v-5h25zM56 0h5v61H0v-5h56z" fill="#000"/></mask></defs><rect width="86" height="86" rx="7" fill="var(--acc)" mask="url(#sm_logo)"/></svg>`;
+const LOGO = `<svg class="logo" viewBox="0 6 256 92" aria-label="JDR"><g transform="translate(14 0) skewX(-14)" fill="none" stroke="var(--acc)" stroke-width="17" stroke-linejoin="miter"><path d="M14 12H70V86H8V62"/><path d="M96 12H140L158 30V68L140 86H96Z"/><path d="M184 92V12H226V49H189L232 88"/></g></svg>`;
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -82,7 +82,7 @@ function eventCardHTML(m) {
 }
 
 function renderHome() {
-  $hdr.innerHTML = `${LOGO}<h1>KARTIFY</h1><button id="new" class="pri sm">+ New event</button>`;
+  $hdr.innerHTML = `${LOGO}<h1 class="brandname">JACK DEX RACING</h1><button id="new" class="pri sm">+ New event</button>`;
   $nav.className = ''; $nav.innerHTML = '';
   const fl = (ui.filter ||= { q: '', kart: '', track: '', driver: '' });
   const has = state.meetings.length > 0;
@@ -176,10 +176,10 @@ function renderHome() {
 
 async function exportBackup() {
   const text = store.exportJSON(state);
-  const name = `kartify-backup-${store.today()}.json`;
+  const name = `jdr-backup-${store.today()}.json`;
   const file = new File([text], name, { type: 'application/json' });
   if (navigator.canShare && navigator.canShare({ files: [file] })) {
-    try { await navigator.share({ files: [file], title: 'Kartify backup' }); return; }
+    try { await navigator.share({ files: [file], title: 'JDR backup' }); return; }
     catch (e) { if (e.name === 'AbortError') return; }
   }
   const a = document.createElement('a');

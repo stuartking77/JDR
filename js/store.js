@@ -2,7 +2,7 @@ import { LEGACY_SESSIONS, FIELDS, TIMES, casterDegrees, signed } from './schema.
 import { tyreHasData, upgradeTyre } from './pressure.js';
 import { fuelHasData } from './fuel.js';
 
-const KEY = 'kartify.v1';
+const KEY = 'jdr.v1';
 
 export function uid() {
   return Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
@@ -245,7 +245,7 @@ export function save(state, immediate = false) {
 }
 
 export function exportJSON(state) {
-  return JSON.stringify({ app: 'kartify', exportedAt: new Date().toISOString(), ...state }, null, 2);
+  return JSON.stringify({ app: 'jdr', exportedAt: new Date().toISOString(), ...state }, null, 2);
 }
 
 // Merge imported events by id; imported copy wins if newer.
